@@ -1,2 +1,4 @@
 # Table Of Contents
 1. [Basic Usage](https://github.com/TGMDevelopment/JsonTGM/wiki/Basic-Usage)
+2. [Advanced Usage](https://github.com/TGMDevelopment/JsonTGM/wiki/Advanced-Usage)
+3. [Type Adapters](https://github.com/TGMDevelopment/JsonTGM/wiki/Type-Adapters)
