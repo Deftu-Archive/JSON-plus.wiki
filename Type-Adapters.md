@@ -39,6 +39,6 @@ public class TypeAdapterExampleApplication {
         TypeAdapterExampleApplication.instance.start();
     }
 
-}```
+}``````
 
 Above is an example application to showcase the type adapter API. Type adapters modify the serialization and deserialization process of certain classes, allowing more flexibility on the developer's end when dealing with custom storage classes.
