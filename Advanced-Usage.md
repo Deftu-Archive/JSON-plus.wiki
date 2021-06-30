@@ -27,7 +27,7 @@ public class AdvancedExampleApplication {
         System.out.println(String.format("%s | %s | %s", deserialized.name, deserialized.title, deserialized.online));
     }
 
-    @JsonSerialize("data") /* The annotation is not required for deserialization. */
+    @JsonSerialize("data") /* The annotation is not required for deserialization and the create method for serialization. */
     public static class SerializedData {
         public final String name;
         @JsonSerializeName("rank") /* Makes both the serializer and deserializer recognize the object element name as rank, and sets this to it's value. */
