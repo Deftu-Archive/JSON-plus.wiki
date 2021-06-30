@@ -6,3 +6,4 @@
 5. [API Requests](https://github.com/TGMDevelopment/JsonTGM/wiki/API-Requests)
 6. [JSON Validator](https://github.com/TGMDevelopment/JsonTGM/wiki/JSON-Validator)
 7. [Prettifier and Unprettifier](https://github.com/TGMDevelopment/JsonTGM/wiki/Prettifier-and-Unprettifier)
+8. [Deep Searcher](https://github.com/TGMDevelopment/JsonTGM/wiki/Deep-Searcher)
